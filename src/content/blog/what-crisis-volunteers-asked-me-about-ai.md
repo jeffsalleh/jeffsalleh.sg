@@ -9,7 +9,7 @@ draft: false
 
 The first thing to fail on Thursday was the technology, in a talk about technology disruption. Am I the only one who finds that funny? The HDMI cable wouldn't hold a signal until the venue swapped it, a few minutes in. I couldn't have asked for a better opening. It meant a longer introduction of myself, and questions from the room became the start of the conversation.
 
-I was at SUSS as a guest lecturer for Crisis Management and Essential Services, speaking to community volunteers from the [Rahmatan Lil Alamin Foundation (RLAF)](https://rlafoundation.org.sg/) who support people in a crisis: new volunteers, seasoned ones and team leads. My brief was the technology, to complement the course modules. That meant how AI is changing crisis communication, where it fails, and how to build for the day it does.
+I was at SUSS as a guest lecturer for Crisis Management and Essential Services, speaking to community volunteers who support people in a crisis: new volunteers, seasoned ones and team leads. My brief was the technology, to complement the course modules. That meant how AI is changing crisis communication, where it fails, and how to build for the day it does.
 
 The questions they asked taught me that human-centric concerns are still integral to any technology presentation. Here they are, with the answers I gave and a few I've had time to sharpen since.
 
@@ -109,7 +109,7 @@ I left the floor open for the volunteers to choose an area they care about, and 
 
 As I told the room at the start, and again at the end: in a crisis, trust is infrastructure. AI can help us build more of it, as long as a person stays in charge of every message.
 
-Thank you to SUSS for the invitation, and to the RLAF volunteers for questions I am still thinking about.
+Thank you to SUSS for the invitation, and to the volunteers for questions I am still thinking about.
 
 ## Sources
 
