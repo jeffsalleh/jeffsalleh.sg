@@ -73,6 +73,7 @@ export const engagements: Engagement[] = [
     where: 'SUSS',
     summary:
       'A guest lecture for community volunteers on how AI changes crisis communication: how it works and fails, fakes and how to prove what is real, how much human control AI needs, engineering for failure, and what AI agents could change next.',
+    post: 'what-crisis-volunteers-asked-me-about-ai',
     public: true,
   },
   {
