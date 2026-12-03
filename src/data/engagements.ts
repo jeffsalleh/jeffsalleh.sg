@@ -59,7 +59,8 @@ export const engagements: Engagement[] = [
     role: 'Fireside chat speaker',
     where: 'Google Singapore',
     summary:
-      "Part of SIF's learning journey to Google: what technology is changing about work, and how to stay ready for what comes next.",
+      "A fireside chat for young changemakers from across ASEAN, China and India, on SIF's learning journey to Google: judgment as the skill AI makes more valuable, three mentors to find early, where to start on a tight budget, and who is responsible for how technology is used.",
+    post: 'three-mentors-and-one-habit',
     public: true,
   },
   {
